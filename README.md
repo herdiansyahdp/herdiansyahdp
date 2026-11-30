@@ -114,11 +114,23 @@ Development
 
 ---
 
-## 📫 Connect With Me
+## 🌐 Find Me Online
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/herdiansyahdp)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/Herdiansyah%20Dwi%20Putra)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/eldks_27)
+<p align="center">
+  <img
+    src="https://www.gitskins.com/api/section/social?username=herdiansyahdp&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F288310854%3Fu%3D00e782f4bdc1fb9c0e07997a561ab89975508c3a%26v%3D4"
+    alt="Herdiansyah Dwi Putra social links"
+    width="100%"
+  />
+</p>
+
+<p align="center">
+  <a href="https://github.com/herdiansyahdp">GitHub</a>
+  &nbsp;•&nbsp;
+  <a href="https://www.linkedin.com/in/Herdiansyah%20Dwi%20Putra">LinkedIn</a>
+  &nbsp;•&nbsp;
+  <a href="https://www.instagram.com/eldks_27">Instagram</a>
+</p>
 
 ---
 
