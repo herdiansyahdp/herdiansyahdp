@@ -117,19 +117,17 @@ Development
 ## 🌐 Find Me Online
 
 <p align="center">
-  <img
-    src="https://www.gitskins.com/api/section/social?username=herdiansyahdp&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F288310854%3Fu%3D00e782f4bdc1fb9c0e07997a561ab89975508c3a%26v%3D4"
-    alt="Herdiansyah Dwi Putra social links"
-    width="100%"
-  />
-</p>
-
-<p align="center">
-  <a href="https://github.com/herdiansyahdp">GitHub</a>
-  &nbsp;•&nbsp;
-  <a href="https://www.linkedin.com/in/Herdiansyah%20Dwi%20Putra">LinkedIn</a>
-  &nbsp;•&nbsp;
-  <a href="https://www.instagram.com/eldks_27">Instagram</a>
+  <a href="https://github.com/herdiansyahdp" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-Visit%20Profile-5F4B8B?style=for-the-badge&logo=github&logoColor=F0EEE9&labelColor=00ABC0" alt="GitHub Profile" />
+  </a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/Herdiansyah%20Dwi%20Putra" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-5F4B8B?style=for-the-badge&logo=linkedin&logoColor=F0EEE9&labelColor=00ABC0" alt="LinkedIn Profile" />
+  </a>
+  &nbsp;
+  <a href="https://www.instagram.com/eldks_27" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-Follow-5F4B8B?style=for-the-badge&logo=instagram&logoColor=F0EEE9&labelColor=00ABC0" alt="Instagram Profile" />
+  </a>
 </p>
 
 ---
