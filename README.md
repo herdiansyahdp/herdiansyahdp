@@ -1,12 +1,3 @@
-<div align="center">
-
-<!-- Profile Hero Banner -->
-  <img
-    src="https://www.gitskins.com/api/readme-reference/hero?username=herdiansyahdp&theme=neon&role=Informatics%20Engineering%20Student%20%7C%20Aspiring%20Software%20Developer&location=Indonesia&v=readme-reference-2"
-    width="100%"
-    alt="Herdiansyah Dwi Putra profile banner"
-  />
-
   <a href="https://github.com/DenverCoder1/readme-typing-svg">
     <img
       src="https://readme-typing-svg.demolab.com/?font=Orbitron&weight=600&size=23&pause=1000&color=00ABC0&center=true&vCenter=true&width=850&height=65&lines=Informatics+Engineering+Student;Python+%C2%B7+MySQL+%C2%B7+Web+Development;Building+projects+%C2%B7+learning+every+day+%F0%9F%9A%80"
