@@ -127,3 +127,5 @@ Development
 ---
 
 > **Build. Learn. Improve. Repeat. 🚀**
+
+<p align="center">Copyright © 2027 Herdiansyah Dwi Putra. All rights reserved.</p>
